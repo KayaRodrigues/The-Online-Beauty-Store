@@ -1,0 +1,213 @@
+body {
+    margin: 0;
+    font-family: 'Arapey';
+    background-color: white;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    background-color: lightyellow;
+    padding: 10px;
+}
+
+.header img {
+    width: 60px;
+    height: 60px;
+}
+
+.header h1 {
+    margin-left: 10px;
+    font-size: 30px;
+}
+
+.sidenav {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  z-index: 1; 
+  top: 0; 
+  left: 0;
+  background-color: lightyellow;
+  overflow-x: hidden;
+  padding-top: 60px; 
+  transition: 0.5s; 
+}
+
+.sidenav a {
+  padding: 8px 8px 8px 32px;
+  text-decoration: none;
+  font-size: 25px;
+  color: black;
+  display: block;
+  transition: 0.3s;
+}
+.sidenav a:hover {
+  color: #f1f1f1;
+}
+.sidenav .closebtn {
+  position: absolute;
+  top: 0;
+  right: 25px;
+  font-size: 36px;
+  margin-left: 50px;
+}
+
+#main {
+  transition: margin-left .5s;
+  padding: 20px;
+}
+
+@media screen and (max-height: 450px) {
+  .sidenav {padding-top: 15px;}
+  .sidenav a {font-size: 18px;}
+}
+.navigation {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: white;
+  padding: 10px;
+}
+.banner {
+  width: 150px;
+  height: auto;
+}
+.cart {
+  font-size: 35px;
+  color: black;
+}
+.navigation span {
+  font-size: 35px;
+  cursor: pointer;
+}
+.brand-info {
+    background-color: pink;
+    margin: 20px;
+    padding: 15px;
+    text-align: center;
+}
+
+.brand-info h2 {
+    font-size: 28px;
+}
+
+.brand-info p {
+    font-size: 20px;
+}
+.featured-product {
+    background-color: pink;
+    margin: 20px;
+    padding: 15px;
+    text-align: center;
+}
+
+.featured-product img {
+    width: 200px;
+    height: auto;
+}
+
+.featured-product h2 {
+    font-size: 28px;
+}
+
+.featured-product p {
+    font-size: 20px;
+}
+.testimonials {
+    background-color: pink;
+    margin: 20px;
+    padding: 15px;
+    text-align: center;
+}
+
+.testimonials h2 {
+    font-size: 28px;
+}
+
+.review {
+    background-color: #ffe4e1;
+    margin: 15px;
+    padding: 10px;
+}
+
+.review p {
+    font-size: 20px;
+}
+.products {
+    text-align: center;
+}
+
+.product {
+    background-color: pink;
+    margin: 20px;
+    padding: 15px;
+    text-align: center;
+}
+
+.product button {
+    padding: 10px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.contact-box {
+    background-color: pink;
+    width: 90%;
+    max-width: 350px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.contact-box h2,
+.contact-box h3 {
+    text-align: center;
+}
+
+.email-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.mail-icon {
+    width: 45px;
+    height: 45px;
+    margin-right: 10px;
+}
+
+.form-row {
+    margin-bottom: 15px;
+}
+
+.form-row label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.form-row input,
+.form-row textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    background-color: lightyellow;
+    border: none;
+}
+
+.form-row textarea {
+    height: 120px;
+    resize: none;
+}
+
+input[type=submit] {
+    display: block;
+    margin: 20px auto 0;
+    padding: 12px 30px;
+    background-color: lightyellow;
+    border: none;
+    border-radius: 25px;
+    font-family: 'Arapey';
+    font-size: 20px;
+    cursor: pointer;
+}

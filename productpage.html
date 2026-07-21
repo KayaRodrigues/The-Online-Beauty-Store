@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+    <head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Makeup</title>
+<link href='https://fonts.googleapis.com/css?family=Arapey' rel='stylesheet'>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    </head>
+
+<body>
+<div class="header">
+
+<div>
+<img src="images/Animated logo.gif" alt="Logo">
+</div>
+
+<div>
+<h1>The Online Beauty Store</h1>
+</div>
+</div>
+
+<div id="mySidenav" class="sidenav">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+  <a href="index.html">Homepage</a>
+  <a href="productpage.html">Makeup</a>
+  <a href="contactpage.html">Contact page</a>
+</div>
+<div class="navigation">
+  <div><span style="font-size:30px;cursor:pointer" onclick="openNav()">&#9776;</span></div>
+  <div><img src="images/The shimmer collection products.jpeg" class="banner" alt="Banner"></div>
+  <div><a href="shoppingcart.html">
+<i class="fa fa-shopping-cart cart"></i>
+</a></div>
+
+</div>
+
+<div class="products">
+<section class="product">
+<h2>Shimmer Blush Duo</h2>
+
+<img src="images/Shimmer blush product.jpeg" 
+width="200">
+
+
+<p>£2.99</p>
+<p>The perfect blush shades to add pigment and glitter to your makeup!</p>
+
+<button onclick="addToCart('Shimmer Blush Duo', 2.99)">
+Add to Cart
+</button>
+
+
+
+<h2>Shimmer Highlighter</h2>
+
+<img src="images/Shimmer Highlighter product.jpeg" 
+width="200">
+
+
+<p>£2.99</p>
+<p>Want to add the perfect amount of shimmer to your makeup? Try our new highlighter!</p>
+
+<button onclick="addToCart('Shimmer Highlighter', 2.99)">
+Add to Cart
+</button>
+
+<h2>Shimmer Pencil Highlighter</h2>
+
+<img src="images/Shimmer pencil Highlighter.jpeg" style="width:200px;height:350px;">
+
+
+<p>£2.99</p>
+<p>Do you need a product that allows you to add shimmer in precise places? Use our new shimmer pencil highlighter!</p>
+
+<button onclick="addToCart('Shimmer Pencil Highlighter', 2.99)">
+Add to Cart
+</button>
+
+<h2>Shimmer Eyeliner</h2>
+
+<img src="images/Shimmer eyeliner product.jpeg" style="width:200px;height:350px;">
+
+
+<p>£2.99</p>
+<p>The best eyeliner with infused glitter!</p>
+
+<button onclick="addToCart('Shimmer Eyeliner', 2.99)">
+Add to Cart
+</button>
+</section>
+</div>
+
+<script src="script.js"></script>
+</section>
